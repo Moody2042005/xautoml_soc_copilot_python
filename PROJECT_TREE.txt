@@ -1,0 +1,29 @@
+xautoml_soc_copilot_python/
+├── .env.example
+├── .gitignore
+├── PROJECT_TREE.txt
+├── README.md
+├── app/Home.py
+├── app/__init__.py
+├── app/config.py
+├── app/db.py
+├── app/research/tasks.py
+├── app/services/ai.py
+├── app/services/audit.py
+├── app/ui.py
+├── docs/AASTMT_TEMPLATE_MAPPING.md
+├── docs/HUMAN_CENTERED_DESIGN.md
+├── docs/PROJECT_TREE.txt
+├── docs/assets/screen_1.png ... screen_8.png
+├── docs/assets/wireframe_explain.png
+├── docs/assets/wireframe_response.png
+├── docs/assets/wireframe_triage.png
+├── docs/design/SCREEN_INVENTORY.md
+├── docs/reports/XAutoML_SOC_Copilot_Python_Human_Centered_Report.docx
+├── docs/research/PARTICIPANT_INFORMATION_AND_CONSENT.docx
+├── docs/research/PROTOCOL.md
+├── launch_unix.sh
+├── launch_windows.bat
+├── requirements.txt
+├── run.py
+├── tests/test_ai.py
